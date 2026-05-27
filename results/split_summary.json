@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "train_ratio": 0.8,
+  "dev_ratio": 0.2,
+  "train_pairs": 39587,
+  "dev_pairs": 10385,
+  "train_unique_bodies": 1346,
+  "dev_unique_bodies": 337,
+  "train_label_distribution": {
+    "agree": {
+      "count": 2904,
+      "percentage": 7.3357
+    },
+    "disagree": {
+      "count": 666,
+      "percentage": 1.6824
+    },
+    "discuss": {
+      "count": 7259,
+      "percentage": 18.3368
+    },
+    "unrelated": {
+      "count": 28758,
+      "percentage": 72.6451
+    }
+  },
+  "dev_label_distribution": {
+    "agree": {
+      "count": 774,
+      "percentage": 7.4531
+    },
+    "disagree": {
+      "count": 174,
+      "percentage": 1.6755
+    },
+    "discuss": {
+      "count": 1650,
+      "percentage": 15.8883
+    },
+    "unrelated": {
+      "count": 7787,
+      "percentage": 74.9831
+    }
+  },
+  "leakage_check": {
+    "is_disjoint": true,
+    "intersection_size": 0,
+    "intersection_preview": []
+  }
+}

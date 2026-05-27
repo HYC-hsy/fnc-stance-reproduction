@@ -1,0 +1,8 @@
+model,split,official_score,max_score,relative_score,accuracy,macro_f1,weighted_f1,agree_f1,disagree_f1,discuss_f1,unrelated_f1,notes
+Majority: all unrelated,dev,1946.75,4544.75,42.8351,0.7498,0.2143,0.6426,0.0,0.0,0.0,0.857,All dev examples are predicted as unrelated.
+TF-IDF + Logistic Regression,dev,2505.75,4544.75,55.135,0.6722,0.3665,0.6719,0.1623,0.0957,0.419,0.789,Pair text = Headline + [SEP] + articleBody; class_weight=None.
+TF-IDF + Logistic Regression + class weight,dev,2443.75,4544.75,53.7708,0.4225,0.3531,0.4612,0.2609,0.265,0.3848,0.5016,Pair text = Headline + [SEP] + articleBody; class_weight=balanced.
+TF-IDF + Logistic Regression (tuned),dev,2545.0,4544.75,55.9987,0.6621,0.3701,0.6676,0.2126,0.0749,0.4127,0.7801,"Pair text = Headline + [SEP] + articleBody; stop_words=None, min_df=1, max_features=100000, class_weight=None."
+TF-IDF + Linear SVM,dev,2622.0,4544.75,57.6929,0.6849,0.4196,0.6906,0.2769,0.186,0.4139,0.8016,Pair text = Headline + [SEP] + articleBody; LinearSVC; class_weight=None.
+TF-IDF + Linear SVM + class weight,dev,2801.25,4544.75,61.6371,0.6405,0.4843,0.6704,0.3505,0.4038,0.4223,0.7607,Pair text = Headline + [SEP] + articleBody; LinearSVC; class_weight=balanced.
+UCL-style MLP reproduction,dev,4153.0000,4544.7500,91.3802,0.9480,0.8179,0.9475,0.7231,0.6879,0.8682,0.9924,UCL-style features = headline TF + body TF + TF-IDF cosine; train-only TF-IDF vocab on dev; one-hidden-layer MLP.
